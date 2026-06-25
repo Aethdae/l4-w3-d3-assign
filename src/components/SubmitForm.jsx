@@ -11,7 +11,10 @@ export default function SubmitForm({ getUsers }) {
       const member = { name, position };
 
       //backend adds default position if an incorrect ones exist, would likely set a enum/dropdown
-      if (member.position != "Lead" && member.position != "Associate") {
+      if (
+        member.position.toLowerCase() != "lead" &&
+        member.position.toLowerCase() != "associate"
+      ) {
         delete member.position;
       }
 

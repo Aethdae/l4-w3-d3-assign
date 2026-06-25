@@ -1,16 +1,21 @@
-# React + Vite
+# Employee Tracking App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Creates and retrieves a small list of employees on a locally hosted server.
 
-Currently, two official plugins are available:
+## Installation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Backend
+  - `py -m venv .venv` to create a python environment
+  - `source .venv/Scripts/activate` to start the environment
+  - `py -m pip install -r requirements.txt` to install python requirements to the environment
+  - `flask run` to start backend server
+- Frontend
+  - `npm i` to get dependencies for the front-end.
+  - `npm run dev` in a different terminal to start frontend site
 
-## React Compiler
+## Usage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- The current employees are listed on the site by default.
+- You can add additional ones by submitting their name and position at the top.
+- The only accepted positions are Lead and Associate, any others will default to Associate.
+- Once submitted, you will then see the new employee propagate on the site.
